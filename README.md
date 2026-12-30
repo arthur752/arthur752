@@ -1,103 +1,93 @@
+```md
 <div align="center">
 
-# `arthur@github`
+# `arthur@github:~$`
 
-### Backend Developer | Software Developer
+### `Backend Developer` · `Software Development`
 
-`building • learning • debugging`
+[![GitHub](https://img.shields.io/badge/GitHub-arthur752-00ff88?style=flat-square&logo=github&logoColor=white)](https://github.com/arthur752)
+![Status](https://img.shields.io/badge/STATUS-LEARNING-00ff88?style=flat-square)
 
-[🇧🇷 Português](#pt-br) · [🇺🇸 English](#english)
+`building systems. solving problems. writing code.`
 
 </div>
 
 ---
 
-## `01. whoami`
+### `> whoami`
 
-<a name="english"></a>
+```bash
+$ whoami
+Arthur Jhonas
 
-I'm Arthur Jhonas, a software developer with a technical background in Systems Development.
+$ cat profile.txt
+Software Developer
+Technical Degree in Systems Development
+Backend-oriented | Problem Solver
+```
 
-My main interests are backend development, APIs, databases and software architecture.
+### `> tech --list`
 
-I enjoy understanding how systems work behind the interface, solving technical problems and turning ideas into functional applications.
-
-I'm constantly improving my skills through practical projects and exploring new technologies.
-
-<a name="pt-br"></a>
-
-Sou Arthur Jhonas, desenvolvedor de software com formação técnica em Desenvolvimento de Sistemas.
-
-Tenho maior interesse em desenvolvimento backend, APIs, bancos de dados e arquitetura de software.
-
-Gosto de entender como os sistemas funcionam por trás das interfaces, resolver problemas técnicos e transformar ideias em aplicações funcionais.
-
-Busco evoluir constantemente por meio de projetos práticos e exploração de novas tecnologias.
-
----
-
-## `02. tech_stack`
-
-**Languages & Backend**
-
+**Backend**
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 
 **Frontend**
-
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Database & Tools**
-
+**Tools & Database**
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
-## `03. featured_projects`
+### `> projects --featured`
 
-### `> VendaSmart`
+| Project | Description | Stack |
+|---|---|---|
+| **VendaSmart** | Sales management system | React · Node · MySQL |
+| **FarmaEstudo** | Educational platform MVP | Web Development |
 
-A full-stack sales management application developed to explore practical software development and system integration.
-
-- React
-- Node.js
-- Express
-- MySQL
-
-[View repository](SEU_LINK_VENDASMART)
-
-### `> FarmaEstudo`
-
-An educational web application developed as an MVP, focused on creating a practical digital learning experience.
-
-[View repository](SEU_LINK_FARMAESTUDO)
+[Explore my repositories →](https://github.com/arthur752?tab=repositories)
 
 ---
 
-## `04. experience`
-
-**Software Development Internship — Unicatólica**
-
-Practical experience in a professional development environment, applying programming knowledge and participating in software development activities.
-
----
-
-## `05. background`
+### `> background`
 
 ```yaml
-education:
-  qualification: Technical Degree
-  field: Systems Development
-  status: completed
+education: Systems Development
+qualification: Technical Degree
+experience: Software Development Internship
+organization: Unicatólica
+```
 
-professional_interests:
-  - Backend Development
-  - API Development
-  - Database Design
-  - Software Engineering
+---
+
+### `> current_process`
+
+```bash
+[+] Improving backend development
+[+] Building personal projects
+[+] Exploring software architecture
+```
+
+---
+
+### `> connect`
+
+[![GitHub](https://img.shields.io/badge/GitHub-arthur752-181717?style=flat-square&logo=github)](https://github.com/arthur752)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](SEU_LINKEDIN)
+
+<div align="center">
+
+`exit 0`
+
+**Thanks for visiting.**
+
+</div>
+```
