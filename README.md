@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0D1117,50:064E3B,100:00FF88&text=ARTHUR%20JHONAS&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=BACKEND%20DEVELOPER%20%7C%20SOFTWARE%20DEVELOPER&descAlignY=60&descSize=14&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0D1117,50:064E3B,100:00FF88&text=BEM%20VINDO&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=BACKEND%20DEVELOPER%20%7C%20SOFTWARE%20DEVELOPER&descAlignY=60&descSize=14&animation=fadeIn" />
 
 <a href="https://github.com/arthur752">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=500&lines=Hello%2C+World!;Building+systems+and+solving+problems.;Always+learning%2C+always+building." />
